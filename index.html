@@ -8,150 +8,104 @@
 <meta property="og:title" content="Numaan Bin Husain — Links">
 <meta property="og:description" content="Portfolio, GitHub, socials, and live builds. One link for everything.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%230a0a0b%22/><text x=%2250%22 y=%2268%22 font-size=%2260%22 font-family=%22Arial%22 font-weight=%22900%22 fill=%22%23e8ff47%22 text-anchor=%22middle%22>N</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23171512%22/><text x=%2250%22 y=%2270%22 font-size=%2262%22 font-family=%22Georgia%22 font-style=%22italic%22 fill=%22%23c9a86a%22 text-anchor=%22middle%22>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0b;--panel:#141416;--panel2:#1b1b1e;--text:#f5f2ea;--muted:#a8a49a;--line:#2a2a2e;--accent:#e8ff47;--accent2:#ff5c39}
+:root{--bg:#171512;--text:#e9e2d4;--muted:#a79d8c;--faint:#8d8474;--line:#38332a;--gold:#c9a86a}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;min-height:100svh;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 85% -5%,rgba(232,255,71,.14),transparent 60%),radial-gradient(700px 500px at -10% 90%,rgba(255,92,57,.12),transparent 60%);pointer-events:none}
-.marquee{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:10px 0;font-family:Archivo,sans-serif;font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase;color:var(--muted)}
-.marquee span{display:inline-block;animation:scroll 26s linear infinite}
-.marquee b{color:var(--accent)}
-@keyframes scroll{to{transform:translateX(-50%)}}
-main{position:relative;max-width:640px;margin:0 auto;padding:44px 20px 56px}
-.head{text-align:left;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
-.avatar{width:96px;height:96px;border-radius:28px;border:2px solid var(--accent);display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:900;font-size:44px;color:var(--accent);transform:rotate(-3deg);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.avatar:hover{transform:rotate(0) scale(1.04)}
-h1{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(38px,9vw,58px);line-height:.98;letter-spacing:-.02em;margin:20px 0 10px;text-transform:uppercase}
-h1 em{font-style:normal;color:var(--accent)}
-.bio{color:var(--muted);font-size:16px;line-height:1.55;max-width:46ch}
-.bio strong{color:var(--text);font-weight:600}
-.actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
-.btn{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--text);font:600 14px Inter,sans-serif;padding:11px 18px;border-radius:999px;cursor:pointer;transition:transform .2s,background .2s,border-color .2s;text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:44px}
-.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
-.btn.primary{background:var(--accent);color:#111;border-color:var(--accent)}
-.btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-h2{font-family:Archivo,sans-serif;font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:38px 0 14px;display:flex;align-items:center;gap:12px}
-h2::after{content:"";flex:1;height:1px;background:var(--line)}
-.links{display:grid;gap:12px}
-.card{display:flex;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;text-decoration:none;color:var(--text);transition:transform .22s cubic-bezier(.2,.8,.2,1),border-color .22s,background .22s;animation:rise .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*55ms)}
-.card:hover{transform:translateY(-3px) scale(1.01);border-color:var(--accent);background:var(--panel2)}
-.card:active{transform:scale(.99)}
-.icon{flex:0 0 48px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#222227;color:var(--accent)}
-.icon svg{width:24px;height:24px}
-.card.featured{background:var(--accent);color:#111;border-color:var(--accent)}
-.card.featured .icon{background:#111;color:var(--accent)}
-.card.featured .sub{color:#3d3d22}
-.card.hot{border-color:rgba(255,92,57,.55)}
-.card.hot .icon{color:var(--accent2)}
-.title{font-family:Archivo,sans-serif;font-weight:800;font-size:18px;letter-spacing:-.01em}
-.sub{color:var(--muted);font-size:13.5px;margin-top:2px;line-height:1.4}
-.arrow{margin-left:auto;font-size:20px;transition:transform .22s;flex:0 0 auto}
-.card:hover .arrow{transform:translate(3px,-3px)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.grid .card{flex-direction:column;align-items:flex-start;gap:12px}
-.grid .arrow{display:none}
-footer{margin-top:44px;color:var(--muted);font-size:13px;line-height:1.6;border-top:1px solid var(--line);padding-top:20px}
-footer a{color:var(--text)}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@media(max-width:480px){.grid{grid-template-columns:1fr}.title{font-size:17px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--text);font-family:"Playfair Display",Georgia,serif;min-height:100svh}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(700px 420px at 50% -8%,rgba(201,168,106,.13),transparent 65%);pointer-events:none}
+main{position:relative;max-width:600px;margin:0 auto;padding:64px 28px 60px;text-align:center}
+.mono{width:84px;height:84px;margin:0 auto;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:36px;font-style:italic;color:var(--gold);animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.kick{font-style:italic;color:var(--gold);margin:24px 0 10px;font-size:16px;animation:rise .8s .05s cubic-bezier(.2,.8,.2,1) both}
+h1{font-size:clamp(42px,10vw,58px);line-height:1.04;font-weight:500;animation:rise .8s .1s cubic-bezier(.2,.8,.2,1) both}
+h1 em{font-style:italic;font-weight:400}
+.rule{display:flex;align-items:center;gap:14px;margin:28px auto 0;max-width:220px;color:var(--gold);animation:rise .8s .15s both}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line)}
+.bio{color:var(--muted);margin:22px auto 8px;line-height:1.65;max-width:38ch;font-size:16.5px;animation:rise .8s .2s both}
+.actions{display:flex;justify-content:center;gap:26px;margin-top:18px;font-family:Inter,sans-serif;animation:rise .8s .25s both}
+.actions a,.actions button{background:none;border:0;border-bottom:1px solid var(--gold);color:var(--text);font:500 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:6px 2px;cursor:pointer;text-decoration:none;transition:color .25s}
+.actions a:hover,.actions button:hover{color:var(--gold)}
+h2{font-family:Inter,sans-serif;font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--faint);margin:48px 0 6px;text-align:left}
+.list{text-align:left}
+.row{display:flex;gap:14px;align-items:baseline;padding:16px 4px;border-top:1px solid var(--line);color:var(--text);text-decoration:none;transition:padding-left .3s cubic-bezier(.2,.8,.2,1),color .3s;animation:rise .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*45ms)}
+.list .row:last-child{border-bottom:1px solid var(--line)}
+.row:hover{padding-left:14px;color:var(--gold)}
+.row:focus-visible,.actions *:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+.n{color:var(--gold);font-style:italic;font-size:13px;min-width:22px}
+.t{font-size:21px;font-weight:500}
+.row:hover .t{font-style:italic}
+.s{margin-left:auto;color:var(--faint);font-size:12px;font-family:Inter,sans-serif;text-align:right;line-height:1.45;max-width:42%}
+.a{color:var(--gold);transition:transform .3s}
+.row:hover .a{transform:translate(3px,-3px)}
+footer{margin-top:52px;color:var(--faint);font-size:14px;font-style:italic;line-height:1.7}
+footer a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--line)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:460px){.t{font-size:19px}.s{display:none}.s.keep{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="marquee" aria-hidden="true"><span>Apps <b>•</b> Games <b>•</b> AI tools <b>•</b> Websites <b>•</b> Building in public <b>•</b> Apps <b>•</b> Games <b>•</b> AI tools <b>•</b> Websites <b>•</b> Building in public <b>•</b>&nbsp;</span></div>
 <main>
-  <header class="head">
-    <div class="avatar" aria-hidden="true">N.</div>
-    <h1>Numaan<br>Bin <em>Husain</em></h1>
-    <p class="bio"><strong>BTech AIML student and generalist builder.</strong> I ship apps, games, AI tools and websites — and post the whole journey. Everything of mine lives below.</p>
-    <div class="actions">
-      <a class="btn primary" href="mailto:numaanbinhusain@gmail.com?subject=Let%27s%20build%20something">✉ Work with me</a>
-      <button class="btn" id="shareBtn" type="button">↗ Share this page</button>
-      <button class="btn" id="copyBtn" type="button">⧉ Copy link</button>
-    </div>
-  </header>
+  <div class="mono" aria-hidden="true">N.</div>
+  <p class="kick">builder, Mumbai — BTech AIML</p>
+  <h1>Numaan<br><em>Bin Husain</em></h1>
+  <div class="rule" aria-hidden="true">✦</div>
+  <p class="bio">Apps, games, AI tools and websites. Shipped daily, posted honestly. Everything of mine, in one place.</p>
+  <div class="actions">
+    <a href="mailto:numaanbinhusain@gmail.com?subject=Let%27s%20build%20something">Work with me</a>
+    <button id="shareBtn" type="button">Share</button>
+    <button id="copyBtn" type="button">Copy link</button>
+  </div>
 
   <h2>Start here</h2>
-  <div class="links">
-    <a class="card featured" style="--i:1" href="https://www.numaanbinhusain.qd.je/" target="_blank" rel="noreferrer">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg></span>
-      <span><span class="title">Portfolio</span><div class="sub">numaanbinhusain.qd.je — the full story, projects and resume</div></span><span class="arrow">↗</span>
-    </a>
-    <a class="card" style="--i:2" href="https://github.com/iamkorvynn" target="_blank" rel="noreferrer">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36a3.05 3.05 0 0 0-1.28-1.68c-1.04-.72.08-.7.08-.7a2.42 2.42 0 0 1 1.77 1.18 2.46 2.46 0 0 0 3.35.96 2.47 2.47 0 0 1 .73-1.54c-2.55-.29-5.23-1.28-5.23-5.68a4.43 4.43 0 0 1 1.17-3.07 4.14 4.14 0 0 1 .11-3.02s.96-.31 3.13 1.16a10.9 10.9 0 0 1 5.7 0c2.17-1.47 3.13-1.16 3.13-1.16a4.14 4.14 0 0 1 .11 3.02 4.43 4.43 0 0 1 1.17 3.07c0 4.41-2.69 5.38-5.25 1.28.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg></span>
-      <span><span class="title">GitHub</span><div class="sub">github.com/iamkorvynn — a new app every day, 200 commits each</div></span><span class="arrow">↗</span>
-    </a>
-    <a class="card" style="--i:3" href="https://www.linkedin.com/in/numaan-bin-husain" target="_blank" rel="noreferrer">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg></span>
-      <span><span class="title">LinkedIn</span><div class="sub">linkedin.com/in/numaan-bin-husain — let's connect</div></span><span class="arrow">↗</span>
-    </a>
-    <a class="card" style="--i:4" href="mailto:numaanbinhusain@gmail.com">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
-      <span><span class="title">Email me</span><div class="sub">numaanbinhusain@gmail.com — websites, apps, collabs</div></span><span class="arrow">↗</span>
-    </a>
+  <div class="list">
+    <a class="row" style="--i:1" href="https://www.numaanbinhusain.qd.je/" target="_blank" rel="noreferrer"><span class="n">01</span><span class="t">Portfolio</span><span class="s">numaanbinhusain.qd.je</span><span class="a">↗</span></a>
+    <a class="row" style="--i:2" href="https://github.com/iamkorvynn" target="_blank" rel="noreferrer"><span class="n">02</span><span class="t">GitHub</span><span class="s">@iamkorvynn — an app a day</span><span class="a">↗</span></a>
+    <a class="row" style="--i:3" href="https://www.linkedin.com/in/numaan-bin-husain" target="_blank" rel="noreferrer"><span class="n">03</span><span class="t">LinkedIn</span><span class="s">in/numaan-bin-husain</span><span class="a">↗</span></a>
+    <a class="row" style="--i:4" href="mailto:numaanbinhusain@gmail.com"><span class="n">04</span><span class="t">Email</span><span class="s keep">numaanbinhusain@gmail.com</span><span class="a">↗</span></a>
   </div>
 
   <h2>Instagram</h2>
-  <div class="links">
-    <a class="card hot" style="--i:5" href="https://www.instagram.com/numaansidequests" target="_blank" rel="noreferrer">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
-      <span><span class="title">numaansidequests</span><div class="sub">Building in public — the main journey</div></span><span class="arrow">↗</span>
-    </a>
-    <a class="card" style="--i:6" href="https://www.instagram.com/numaanxi" target="_blank" rel="noreferrer">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
-      <span><span class="title">numaanxi</span><div class="sub">Personal</div></span><span class="arrow">↗</span>
-    </a>
-    <a class="card" style="--i:7" href="https://www.instagram.com/zivorastudios" target="_blank" rel="noreferrer">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
-      <span><span class="title">zivorastudios</span><div class="sub">The studio — websites for businesses</div></span><span class="arrow">↗</span>
-    </a>
-    <a class="card" style="--i:8" href="https://www.instagram.com/numaanclips" target="_blank" rel="noreferrer">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
-      <span><span class="title">numaanclips</span><div class="sub">Clips</div></span><span class="arrow">↗</span>
-    </a>
-    <a class="card" style="--i:9" href="https://www.instagram.com/percyanimation" target="_blank" rel="noreferrer">
-      <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
-      <span><span class="title">percyanimation</span><div class="sub">Roblox stories, animated</div></span><span class="arrow">↗</span>
-    </a>
+  <div class="list">
+    <a class="row" style="--i:5" href="https://www.instagram.com/numaansidequests" target="_blank" rel="noreferrer"><span class="n">05</span><span class="t">@numaansidequests</span><span class="s">building in public</span><span class="a">↗</span></a>
+    <a class="row" style="--i:6" href="https://www.instagram.com/numaanxi" target="_blank" rel="noreferrer"><span class="n">06</span><span class="t">@numaanxi</span><span class="s">personal</span><span class="a">↗</span></a>
+    <a class="row" style="--i:7" href="https://www.instagram.com/zivorastudios" target="_blank" rel="noreferrer"><span class="n">07</span><span class="t">@zivorastudios</span><span class="s">the studio</span><span class="a">↗</span></a>
+    <a class="row" style="--i:8" href="https://www.instagram.com/numaanclips" target="_blank" rel="noreferrer"><span class="n">08</span><span class="t">@numaanclips</span><span class="s">clips</span><span class="a">↗</span></a>
+    <a class="row" style="--i:9" href="https://www.instagram.com/percyanimation" target="_blank" rel="noreferrer"><span class="n">09</span><span class="t">@percyanimation</span><span class="s">Roblox stories</span><span class="a">↗</span></a>
   </div>
 
   <h2>Play my builds</h2>
-  <div class="grid">
-    <a class="card" style="--i:10" href="https://city-explorer-gilt.vercel.app/" target="_blank" rel="noreferrer"><span class="title">City Explorer</span><span class="sub">Explore a 3D city as the sculpted ninja</span></a>
-    <a class="card" style="--i:11" href="https://jungle-survival-cyan.vercel.app/" target="_blank" rel="noreferrer"><span class="title">Jungle Survival</span><span class="sub">Survive 3 days. Leaderboard inside</span></a>
-    <a class="card" style="--i:12" href="https://iamkorvynn.github.io/ninja-game/" target="_blank" rel="noreferrer"><span class="title">Ninja Game</span><span class="sub">Control the ninja, knock down the dummies</span></a>
-    <a class="card" style="--i:13" href="https://iamkorvynn.github.io/valley-explorer/" target="_blank" rel="noreferrer"><span class="title">Valley Explorer</span><span class="sub">Collect 20 fireflies in a golden valley</span></a>
-    <a class="card" style="--i:14" href="https://iamkorvynn.github.io/realistic-3d-valley/" target="_blank" rel="noreferrer"><span class="title">3D Valley</span><span class="sub">Realistic code-only three.js scene</span></a>
-    <a class="card" style="--i:15" href="https://socialable.quadcampus.workers.dev/" target="_blank" rel="noreferrer"><span class="title">Socialable</span><span class="sub">Community app, web + Android</span></a>
+  <div class="list">
+    <a class="row" style="--i:10" href="https://city-explorer-gilt.vercel.app/" target="_blank" rel="noreferrer"><span class="n">10</span><span class="t">City Explorer</span><span class="s">3D city, sculpted ninja</span><span class="a">↗</span></a>
+    <a class="row" style="--i:11" href="https://jungle-survival-cyan.vercel.app/" target="_blank" rel="noreferrer"><span class="n">11</span><span class="t">Jungle Survival</span><span class="s">survive three days</span><span class="a">↗</span></a>
+    <a class="row" style="--i:12" href="https://iamkorvynn.github.io/ninja-game/" target="_blank" rel="noreferrer"><span class="n">12</span><span class="t">Ninja Game</span><span class="s">arena, training dummies</span><span class="a">↗</span></a>
+    <a class="row" style="--i:13" href="https://iamkorvynn.github.io/valley-explorer/" target="_blank" rel="noreferrer"><span class="n">13</span><span class="t">Valley Explorer</span><span class="s">twenty fireflies</span><span class="a">↗</span></a>
+    <a class="row" style="--i:14" href="https://iamkorvynn.github.io/realistic-3d-valley/" target="_blank" rel="noreferrer"><span class="n">14</span><span class="t">3D Valley</span><span class="s">code-only three.js scene</span><span class="a">↗</span></a>
+    <a class="row" style="--i:15" href="https://socialable.quadcampus.workers.dev/" target="_blank" rel="noreferrer"><span class="n">15</span><span class="t">Socialable</span><span class="s">community app</span><span class="a">↗</span></a>
   </div>
 
-  <h2>Websites I've shipped</h2>
-  <div class="links">
-    <a class="card" style="--i:16" href="https://emberlight-dining.vercel.app/" target="_blank" rel="noreferrer">
-      <span><span class="title">Emberlight Dining</span><div class="sub">Restaurant website sample — want one like this? Email me</div></span><span class="arrow">↗</span>
-    </a>
-    <a class="card" style="--i:17" href="https://kage-landing-page.pages.dev/" target="_blank" rel="noreferrer">
-      <span><span class="title">Kage Landing Page</span><div class="sub">Cinematic landing page build</div></span><span class="arrow">↗</span>
-    </a>
+  <h2>Websites shipped</h2>
+  <div class="list">
+    <a class="row" style="--i:16" href="https://emberlight-dining.vercel.app/" target="_blank" rel="noreferrer"><span class="n">16</span><span class="t">Emberlight Dining</span><span class="s">restaurant sample</span><span class="a">↗</span></a>
+    <a class="row" style="--i:17" href="https://kage-landing-page.pages.dev/" target="_blank" rel="noreferrer"><span class="n">17</span><span class="t">Kage</span><span class="s">cinematic landing page</span><span class="a">↗</span></a>
   </div>
 
   <footer>
-    Want a website or app built? <a href="mailto:numaanbinhusain@gmail.com?subject=Website%20%2F%20app%20build">numaanbinhusain@gmail.com</a><br>
-    © <span id="year"></span> Numaan Bin Husain · Built by me, obviously.
+    Want a website or app built?<br>
+    <a href="mailto:numaanbinhusain@gmail.com?subject=Website%20%2F%20app%20build">numaanbinhusain@gmail.com</a><br>
+    © <span id="year"></span> Numaan Bin Husain
   </footer>
 </main>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const url=location.href;
 document.getElementById('copyBtn').addEventListener('click',async e=>{
-  try{await navigator.clipboard.writeText(url);e.target.textContent='✓ Copied';}
+  try{await navigator.clipboard.writeText(url);e.target.textContent='Copied';}
   catch{e.target.textContent=url;}
-  setTimeout(()=>e.target.textContent='⧉ Copy link',2000);
+  setTimeout(()=>e.target.textContent='Copy link',2000);
 });
 document.getElementById('shareBtn').addEventListener('click',async()=>{
   if(navigator.share){try{await navigator.share({title:'Numaan Bin Husain — Links',url})}catch{}}
